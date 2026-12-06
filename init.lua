@@ -24,6 +24,12 @@ vim.keymap.set("v", "<space>x", ":.lua<CR>")
 vim.keymap.set("n", "<M-j>", "<cmd>cnext<CR>")
 vim.keymap.set("n", "<M-k>", "<cmd>cprev<CR>")
 
+-- Restore parent directory nav
+vim.keymap.set("n", "-", "<Plug>(nvim-dir-up)", {
+  silent = true,
+  desc = "Open parent directory",
+})
+
 -- Highlight when yanking (copying) text
 --  Try it with 'yap' in normal mode
 --  See `:help vim.highlight.on_yank()`
