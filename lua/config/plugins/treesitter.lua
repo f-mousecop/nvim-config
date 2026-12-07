@@ -25,7 +25,18 @@ return {
         'yaml',
         'json',
         'astro',
+        'bash',
       }
+
+      -- enable treesitter highlighting
+      vim.api.nvim_create_autocmd('FileType', {
+        group = vim.api.nvim_create_augroup('custom-treesitter', {
+          clear = true,
+        }),
+        callback = function(args)
+          pcall(vim.treesitter.start, args.buf)
+        end,
+      })
     end,
   }
 }

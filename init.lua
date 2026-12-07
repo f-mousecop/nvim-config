@@ -2,17 +2,19 @@ print("advent of hello")
 
 require("config.lazy")
 
-vim.opt.shiftwidth = 4
+vim.opt_global.tabstop = 4
+vim.opt_global.shiftwidth = 4
+vim.opt_global.softtabstop = -1
+vim.opt_global.expandtab = true
+vim.opt_global.copyindent = false
 vim.opt.clipboard = "unnamedplus"
 
 -- Enable line wrapping
-vim.opt.wrap = true
+vim.opt_global.wrap = true
 
 -- Wrapped lines align with the start of the code line
-vim.opt.breakindent = true
+vim.opt_global.breakindent = true
 
--- Copy the structure of the existing lines when indenting
-vim.opt.copyindent = true
 
 -- Auto insert line breaks at 80 characters
 -- vim.opt.textwidth = 80
